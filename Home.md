@@ -4,4 +4,4 @@ Link naar extern project bord <https://github.com/FengBalei/examenoefening2/proj
 
 Anders [Dit is een link naar het projectbord](https://github.com/FengBalei/examenoefening2/projects/1)
 
-[(Test)]
+Link naar pagina in wiki [[Test]]
